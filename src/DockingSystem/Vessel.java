@@ -10,61 +10,46 @@ public class Vessel {
     
     private double length;
     
-    public Vessel (String name, String vesselID, String countryOfOrigin, double length) {
+    private String arrivalTime;
+    
+    public Vessel(String name, String vesselID, String countryOfOrigin, double length, String arrivalTime) {
         
         this.name = name;
         this.vesselID = vesselID;
         this.countryOfOrigin = countryOfOrigin;
         this.length = length;
+        this.arrivalTime = arrivalTime;
         
     }//end constructor
     
-    
-    
     // Name Getter
-    public String getName () {
+    public String getName() {
         return name;
     }
     
-    // Name Setter
-    public void setName(String name) {
-        this.name = name;
-    }//end
-    
-    
-    
     // VesselID Getter
-    public String getVesselID () {
+    public String getVesselID() {
         return vesselID;
     }
     
-    // VesselID Setter
-    public void setVesselID(String vesselID) {
-        this.vesselID = vesselID;
-    }//end
-    
-    
-    
     // CountryOfOrigin Getter
-    public String getCountryOfOrigin () {
+    public String getCountryOfOrigin() {
         return countryOfOrigin;
     }
     
-    // CountryOfOrigin Setter
-    public void setCountryOfOrigin(String countryOfOrigin) {
-        this.countryOfOrigin = countryOfOrigin;
-    }//end
-    
-    
-    
     // Legnth Getter
-    public double getLength () {
+    public double getLength() {
         return length;
     }
     
-    // Length Setter
-    public void setLength(double length) {
-        this.length = length;
-    }//end
+    // ArrfivalTime Getter
+    public String getArrivalTime() {
+        return arrivalTime;
+    }
+    
+    @Override
+    public String toString() {
+        return "Name: " + name + ", Vessel ID: " + vesselID + ", Country of Origin: " + countryOfOrigin + ", Length: " + length + ", Time of Arrival: " + arrivalTime;
+    }
     
 }//end class

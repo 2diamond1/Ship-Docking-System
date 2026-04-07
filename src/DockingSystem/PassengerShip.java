@@ -2,11 +2,23 @@ package DockingSystem;
 
 public class PassengerShip extends Vessel {
     
-    Vessel hi = new Vessel("Hi", "9", "Vinland", 109.2);
+    private int passengerCapacity;
     
-    public PassengerShip(String name, String vesselID, String countryOfOrigin, double length) {
-        super(name, vesselID, countryOfOrigin, length);
+    public PassengerShip(String name, String vesselID, String countryOfOrigin, double length, String arrivalTime, int passengerCapacity) { 
+        
+        super(name, vesselID, countryOfOrigin, length, arrivalTime);
+        this.passengerCapacity = passengerCapacity;
         
     }
     
-}
+    public int getPassengerCapacity() {
+        return passengerCapacity;
+    }
+    
+    @Override
+    public String toString() {
+        return super.toString() + ", Passenger Capacity: " + passengerCapacity;
+    }
+    
+}//end class
+    
