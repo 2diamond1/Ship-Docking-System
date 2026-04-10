@@ -9,8 +9,9 @@ public class PassengerShip extends Vessel {
         super(name, vesselID, countryOfOrigin, length, arrivalTime);
         this.passengerCapacity = passengerCapacity;
         
-    }
+    }//end constructor
     
+    // PassengerCapacity Getter
     public int getPassengerCapacity() {
         return passengerCapacity;
     }
