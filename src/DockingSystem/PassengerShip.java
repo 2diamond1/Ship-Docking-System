@@ -18,7 +18,7 @@ public class PassengerShip extends Vessel {
     
     @Override
     public String toString() {
-        return super.toString() + ", Passenger Capacity: " + passengerCapacity;
+        return super.toString() + ", Passenger Capacity: " + passengerCapacity + ".";
     }
     
 }//end class

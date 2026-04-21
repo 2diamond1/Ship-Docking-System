@@ -42,7 +42,7 @@ public class Vessel {
         return length;
     }
     
-    // ArrfivalTime Getter
+    // ArrivalTime Getter
     public String getArrivalTime() {
         return arrivalTime;
     }

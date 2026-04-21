@@ -18,7 +18,7 @@ public class CargoShip extends Vessel {
     
     @Override
     public String toString() {
-        return super.toString() + ", Cargo Capacity: " + cargoCapacity;
+        return super.toString() + ", Cargo Capacity: " + cargoCapacity + ".";
     }
     
 }//end class

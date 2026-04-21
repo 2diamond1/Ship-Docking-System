@@ -25,21 +25,30 @@ public class Dock {
         return maxLength;
     }
     
+    // Technically: isOccupied Getter
     public boolean canDock(Vessel v) {
-     
         if (!isOccupied)
             return true;
         else 
             return false;
+    }//end canDock
+    
+    // isOccupied Setter
+    public void setOccupied(boolean isOccupied) {
+        this.isOccupied = isOccupied;
+    }
+    
+    public Docking startDocking(Vessel vessel, String timeAtDocking) {
         
     }
     
-    public startDocking() {
+    public void endDocking() {
         
     }
     
-    public endDocking() {
-        
+    @Override
+    public String toString() {
+        return "Dock ID: " + dockID + ", Maximum Length: " + maxLength + ", Occupied Status: " + isOccupied + ".";
     }
     
-}
+}//end class
