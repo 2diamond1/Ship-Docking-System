@@ -10,15 +10,22 @@ public class CargoShip extends Vessel {
         this.cargoCapacity = cargoCapacity;
         
     }//end constructor
+
+    @Override
+public void printDetails() {
+    super.printDetails();
+    System.out.println("Cargo Capacity: " + cargoCapacity);
+}
     
     // CargoCapacity Getter
     public double getCargoCapacity() {
         return cargoCapacity;
     }
     
-    @Override
-    public String toString() {
-        return super.toString() + ", Cargo Capacity: " + cargoCapacity + ".";
-    }
+   @Override
+public String toString() {
+    return super.toString() +
+            ", Cargo Capacity=" + cargoCapacity;
+}
     
 }//end class
