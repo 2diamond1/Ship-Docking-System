@@ -10,16 +10,23 @@ public class PassengerShip extends Vessel {
         this.passengerCapacity = passengerCapacity;
         
     }//end constructor
+
+    @Override
+public void printDetails() {
+    super.printDetails(); 
+    System.out.println("Passenger Capacity: " + passengerCapacity);
+}
     
     // PassengerCapacity Getter
     public int getPassengerCapacity() {
         return passengerCapacity;
     }
     
-    @Override
-    public String toString() {
-        return super.toString() + ", Passenger Capacity: " + passengerCapacity + ".";
-    }
+   @Override
+public String toString() {
+    return super.toString() +
+            ", Passenger Capacity: " + passengerCapacity;
+}
     
 }//end class
     
