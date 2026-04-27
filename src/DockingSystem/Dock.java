@@ -47,8 +47,12 @@ public class Dock {
     }
     
     @Override
-    public String toString() {
-        return "Dock ID: " + dockID + ", Maximum Length: " + maxLength + ", Occupied Status: " + isOccupied + ".";
-    }
+public String toString() {
+    return "Dock {" +
+            "dockID='" + dockID + '\'' +
+            ", maxLength=" + maxLength +
+            ", isOccupied=" + isOccupied +
+            '}';
+}
     
 }//end class
