@@ -37,9 +37,13 @@ public class Docking {
         System.out.println("Dock " + dock.getDockID() + " is now vacant.");
     }//end endDocking
     
-    @Override
-    public String toString() {
-        return "Dock: " + dock.getDockID() + ", Vessel: " + vessel.getVesselID() + ", Time at Docking: " + timeAtDocking + ".";
-    }
+  @Override
+public String toString() {
+    return "Docking {" +
+            "dock=" + dock +
+            ", vessel=" + vessel +
+            ", timeAtDocking='" + timeAtDocking + '\'' +
+            '}';
+}
     
 }//end class
