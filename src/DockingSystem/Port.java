@@ -19,9 +19,13 @@ public class Port {
         
     }
     
-    @Override
-    public String toString() {
-        return "" + "" + "" + ".";
-    }
+   @Override
+public String toString() {
+    return "Port {" +
+            "docks=" + java.util.Arrays.toString(docks) +
+            ", vessels=" + java.util.Arrays.toString(vessels) +
+            ", activeDockings=" + java.util.Arrays.toString(activeDockings) +
+            '}';
+}
     
 }//end class
