@@ -11,16 +11,29 @@ public class Vessel {
     private double length;
     
     private String arrivalTime;
+
+    static int numberOfVessels;
     
-    public Vessel(String name, String vesselID, String countryOfOrigin, double length, String arrivalTime) {
+    public Vessel(String name, String vesselID, String countryOfOrigin, double length, String arrivalTime,  int numberOfVessels) {
         
         this.name = name;
         this.vesselID = vesselID;
         this.countryOfOrigin = countryOfOrigin;
         this.length = length;
         this.arrivalTime = arrivalTime;
+        this.numberOfVessels= numberOfVessels;
         
     }//end constructor
+
+    public void printDetails() {
+    System.out.println(
+        "Name: " + name +
+        ", ID: " + vesselID +
+        ", Country: " + countryOfOrigin +
+        ", Length: " + length +
+        ", Arrival Time: " + arrivalTime
+        ",numberOfVessels:" + numberOfVessels);
+}
     
     // Name Getter
     public String getName() {
@@ -49,7 +62,7 @@ public class Vessel {
     
     @Override
     public String toString() {
-        return "Name: " + name + ", Vessel ID: " + vesselID + ", Country of Origin: " + countryOfOrigin + ", Length: " + length + ", Time of Arrival: " + arrivalTime;
+        return "Name: " + name + ", Vessel ID: " + vesselID + ", Country of Origin: " + countryOfOrigin + ", Length: " + length + ", Time of Arrival: " + arrivalTime + "countryOfOrigin:" + countryOfOrigin;
     }
     
 }//end class
