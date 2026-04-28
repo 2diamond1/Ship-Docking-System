@@ -16,12 +16,12 @@ public class Docking {
         
     }//end constructor
 
-    // dock Getter
+    // Dock Getter
     public Dock getDock() {
         return dock;
     }
     
-    // vessel Getter
+    // Vessel Getter
     public Vessel getVessel() {
         return vessel;
     }
@@ -31,15 +31,31 @@ public class Docking {
         return timeAtDocking;
     }
     
-    public void endDocking() {
-        dock.setOccupied(false);
-        vessel = null;
-        System.out.println("Dock " + dock.getDockID() + " is now vacant.");
+    // Finished this, need to copy it to other classes
+    public void endDocking(Dock dock) {
+        if (dock.getOccupied()) {
+            vessel = null;            
+            dock.setOccupied(false);    
+            System.out.println("Dock " + dock.getDockID() + " is now vacant.");
+        } else { 
+            System.out.println("Dock is already vacant.");
+        }
     }//end endDocking
+    
+    public void printDetails() {
+        String details = """
+        ===== DOCKING DETAILS =====
+        Occupied Dock: %s
+        Vessel Docked: %s   
+        Time at Docking: %s
+        """.formatted(dock, vessel, timeAtDocking);
+        
+        System.out.println(details);
+    }//end printDetails    
     
     @Override
     public String toString() {
-        return "Dock: " + dock.getDockID() + ", Vessel: " + vessel.getVesselID() + ", Time at Docking: " + timeAtDocking + ".";
+        return "Docking of " + vessel.getName() + " in Dock " + dock.getDockID();
     }
     
 }//end class

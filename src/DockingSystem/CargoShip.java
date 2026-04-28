@@ -15,10 +15,22 @@ public class CargoShip extends Vessel {
     public double getCargoCapacity() {
         return cargoCapacity;
     }
+
+    @Override
+    public void printDetails() {
+        super.printDetails();
+        
+        String details = """
+        Type: Cargo Ship
+        Capacity: %d                                 
+        """.formatted(cargoCapacity);
+        
+        System.out.println(details);
+    }//end printDetails    
     
     @Override
     public String toString() {
-        return super.toString() + ", Cargo Capacity: " + cargoCapacity + ".";
+        return "cargo ship " + super.toString();
     }
     
 }//end class

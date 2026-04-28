@@ -17,8 +17,20 @@ public class PassengerShip extends Vessel {
     }
     
     @Override
+    public void printDetails() {
+        super.printDetails();
+        
+        String details = """
+        Type: Passenger Ship
+        Capacity: %d                                 
+        """.formatted(passengerCapacity);
+        
+        System.out.println(details);
+    }//end printDetails    
+    
+    @Override
     public String toString() {
-        return super.toString() + ", Passenger Capacity: " + passengerCapacity + ".";
+        return "passenger ship " + super.toString();
     }
     
 }//end class

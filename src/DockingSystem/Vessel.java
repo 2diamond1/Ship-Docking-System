@@ -12,6 +12,8 @@ public class Vessel {
     
     private String arrivalTime;
     
+    public static int numberOfVessels;
+    
     public Vessel(String name, String vesselID, String countryOfOrigin, double length, String arrivalTime) {
         
         this.name = name;
@@ -19,6 +21,7 @@ public class Vessel {
         this.countryOfOrigin = countryOfOrigin;
         this.length = length;
         this.arrivalTime = arrivalTime;
+        numberOfVessels++;
         
     }//end constructor
     
@@ -47,9 +50,22 @@ public class Vessel {
         return arrivalTime;
     }
     
+    protected void printDetails() {
+        String details = """
+        ----- VESSEL INFORMATION -----
+        Name: %s
+        ID: %s
+        Country of Origin: %s
+        Length: %f
+        Time of Arrival: %s                 
+        """.formatted(name, vesselID, countryOfOrigin, length, arrivalTime);
+        
+        System.out.print(details);
+    }//end printDetails
+    
     @Override
     public String toString() {
-        return "Name: " + name + ", Vessel ID: " + vesselID + ", Country of Origin: " + countryOfOrigin + ", Length: " + length + ", Time of Arrival: " + arrivalTime;
+        return "" + name + " from " + countryOfOrigin + " (ID: " + vesselID + ")";
     }
     
 }//end class
